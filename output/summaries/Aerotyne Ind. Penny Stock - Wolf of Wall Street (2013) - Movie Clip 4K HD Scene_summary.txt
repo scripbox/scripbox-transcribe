@@ -1,0 +1,23 @@
+Filename: Aerotyne Ind. Penny Stock - Wolf of Wall Street (2013) - Movie Clip 4K HD Scene.mp3
+Language: en
+Processed: 2025-08-07 12:40:46
+==================================================
+
+SUMMARY:
+--------------------
+**USER INTENT:**  
+Investment in penny stocks with high upside potential and low downside risks.
+
+**KEY DETAILS:**  
+- Company Name: Aerotine
+- Stock Price: 10 cents per share
+- Investment Amount: $4,000 for 40,000 shares
+- Potential Profit: Upwards of $60,000
+
+**BRIEF SUMMARY:**  
+The user is interested in investing in penny stocks with significant upside potential and minimal downside risks. They are presented with an opportunity to invest $4,000 in Aerotine, a high-tech firm awaiting patent approval for radar detectors, with the potential to yield a profit of over $60,000.
+
+==================================================
+METADATA:
+Model used: gpt-3.5-turbo
+Tokens used: 846

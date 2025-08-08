@@ -1,0 +1,13 @@
+{
+  "filename": "Leonardo Cracking A Stock Market Deal _ The Wolf of Wall Street _ Amazon Prime Video.mp3",
+  "language": "hi",
+  "processed": "2025-08-07 12:37:28",
+  "summary": "**USER INTENT:** Investment inquiry and seeking advice on a specific stock.\n\n**KEY DETAILS:** The user is interested in a stock named \"Aerotainment National\" which has recently dropped in the market by 10 cents per share. They mention potential profit of $6000 and express interest in borrowing money to invest. The user also talks about their confidence in the stock and willingness to take risks.\n\n**BRIEF SUMMARY:** The user is inquiring about investing in the stock of \"Aerotainment National,\" which has recently dropped in value. They are considering borrowing money to potentially earn a profit of $6000 and express confidence in the stock's performance despite potential risks.",
+  "model_used": "gpt-3.5-turbo",
+  "tokens_used": {
+    "prompt_tokens": 1636,
+    "completion_tokens": 136,
+    "total_tokens": 1772
+  },
+  "type": "summary"
+}
